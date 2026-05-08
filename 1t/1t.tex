@@ -1,0 +1,110 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage{cmap}
+\usepackage{mathtext}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+\usepackage{indentfirst}
+\usepackage{amsmath,amsfonts,amssymb,amsthm,mathtools}
+\usepackage{icomma}
+\usepackage{geometry}
+\geometry{top=25mm}
+\geometry{bottom=35mm}
+\geometry{left=35mm}
+\geometry{right=20mm}
+
+\author{
+    Выполнил: Першиков И.\,В. \\
+    Группа: М-15
+}
+\title{Лабораторная работа по \LaTeX}
+\date{\today}
+
+\begin{document}
+
+    \maketitle
+
+    \section*{Задание 4}
+    Определение подмножества $\subseteq$ выглядит следующим образом:
+    \[
+        a \subseteq b \Longleftrightarrow \forall x(x \in a \to x \in b)
+    \]
+
+    \section*{Задание 11}
+    Условие непрерывности функции $f$:
+    \[
+        \forall \varepsilon > 0\ \exists \delta > 0
+        \left(|x-y|<\delta \to |f(x)-f(y)|<\varepsilon\right)
+    \]
+
+    \section*{Задание 18}
+    Дифференцирование некоторых функций:
+    \[
+        \left(\frac{1}{x}\right)'=-\frac{1}{x^2}
+    \]
+    \[
+        \left(\frac{1-x}{1+x}\right)'=
+        (1-x)'\times\left(\frac{1}{1+x}\right)
+        +(1-x)\times\left(\frac{1}{1+x}\right)'
+    \]
+
+    \section*{Задание 25}
+    Уравнение гармонических колебаний
+    \[
+        \ddot{x}=-\alpha^2x
+    \]
+    имеет общее решение вида
+    \[
+        x=a\sin \alpha t+b\cos \alpha t
+    \]
+
+    \section*{Задание 32}
+    Линейная функция:
+    \[
+        L(x)=\sum_{i=1}^{k}a_i x_i
+    \]
+
+    \section*{Задание 39}
+    Гиперэкспонента:
+    \[
+        H(x)=\underbrace{2^{2^{\cdot^{\cdot^{2}}}}}_{x}
+    \]
+
+    \section*{Задание 46}
+    Функция конфинальности определяется следующим образом:
+    \[
+        \operatorname{cf}(\alpha)=
+        \min\{|\beta|:\beta\subseteq\alpha\text{ --- конфинальное подмножество}\}
+    \]
+
+    \section*{Задание 53}
+    \textbf{Теорема 4 (Теорема Лагранжа).}
+    Каждое натуральное число является суммой четырех квадратов.
+
+    Как следствие можно получить.
+
+    \textbf{Утверждение 5.}
+    Ультрапроизведение полей конечной характеристики невещественно.
+
+    \textbf{Доказательство.}
+    Для поля конечной характеристики согласно теореме 4 выполняется
+    \[
+        (\exists x_1,\ldots,x_4)\sum_{i=1}^{4}x_i^2=-1.
+    \]
+    Это же будет выполнено и в ультрапроизведении.
+
+    \section*{Задание 6}
+    Среди чисел
+    \[
+        n!+2,\ldots,n!+n
+    \]
+    нет простых.
+
+    \section*{Задание 13}
+    Ряд Лейбница:
+    \[
+        \frac{\pi}{4}=1-\frac{1}{3}+\frac{1}{5}
+        -\frac{1}{7}+\frac{1}{9}-\cdots
+    \]
+\end{document}
